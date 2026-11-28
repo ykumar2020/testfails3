@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "api": "https://datasets-server.huggingface.co/rows",
-  "retrievedAt": "2026-11-27T19:00:00Z",
+  "retrievedAt": "2026-11-28T17:33:43Z",
   "license": "CC BY 4.0",
   "boards": {
     "text": {
@@ -1381,5 +1381,5 @@
     }
   },
   "errors": [],
-  "sha256": "6fd93df7f56d63815cde416c20930b446f8772a37a1f1a8de2f827856ad4563b"
+  "sha256": "a0ccff7e567805f5aea0babffc321a88ae3d465b90230a1327d3e61f85575e26"
 }
